@@ -1,0 +1,1 @@
+-keep class cl.serialscan.engine.SerialScanEngineModule { *; }

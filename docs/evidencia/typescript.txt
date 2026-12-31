@@ -1,0 +1,7 @@
+> npm run check
+
+> serialscan@2.0.0 check
+> tsc --noEmit
+
+
+EXIT 0

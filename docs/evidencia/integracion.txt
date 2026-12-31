@@ -1,0 +1,49 @@
+> npm test
+
+> serialscan@2.0.0 test
+> tsx --test --test-concurrency=1 tests/*.test.ts
+
+✔ Decodifica los píxeles de un JPEG code128 (201.0396ms)
+✔ Decodifica los píxeles de un JPEG code39 (471.4557ms)
+✔ Decodifica los píxeles de un JPEG ean13 (131.7955ms)
+✔ Decodifica los píxeles de un JPEG ean8 (94.3997ms)
+✔ Decodifica los píxeles de un JPEG upca (116.265ms)
+✔ Decodifica los píxeles de un JPEG upce (60.5915ms)
+✔ Decodifica los píxeles de un JPEG qrcode (34.2211ms)
+✔ Decodifica los píxeles de un JPEG datamatrix (15.675ms)
+✔ Decodifica los píxeles de un JPEG pdf417 (35.2893ms)
+✔ Decodifica los píxeles de un JPEG interleaved2of5 (129.3742ms)
+✔ Migración PostgreSQL, RLS, dos clientes, concurrencia, reintento y conflicto (1378.3022ms)
+✔ Una edición posterior a la solicitud queda pendiente hasta el próximo envío (7.855ms)
+✔ La galería de Android entrega el tipo numérico de ML Kit y la cámara devuelve texto (12.8219ms)
+✔ Una copia de otra cuenta y una copia incompleta no modifican el inventario (13.2167ms)
+✔ Lectura repetida, unidad compartida, papelera y secuencia entre categorías (11.664ms)
+✔ Un fallo revierte el número y el registro, incluso sin red (2.9259ms)
+✔ Dos teléfonos, sin rango, con rango, rango agotado y cambio de año (288.7334ms)
+✔ Cierre y reapertura real de SQLite, filtros, edición y cambio de formato (69.3337ms)
+✔ Restauración conserva series y fotos, descarta sesiones y rangos (16.9006ms)
+✔ Excel conserva texto y CSV neutraliza fórmulas. El PDF escapa contenido (10.5405ms)
+SQLite en Windows. Altas (ms) 5667.6 Búsquedas (ms) 15.1, 13.4, 13.2, 13.7, 13.6, 14.3, 13.4, 13.5, 14.6, 16.1
+✔ Actualización del esquema 1, papelera, fotos, secuencia, preferencias y respaldo anterior (351.5818ms)
+✔ Se rechaza una base futura sin degradarla ni borrar datos (37.0816ms)
+✔ Serie de fabricante, UUID y serie interna bloquean duplicados incluso con otra unidad (10.402ms)
+✔ Plantilla de serie, año, piso local y JSON selectivo sin credenciales (14.477ms)
+✔ Un cierre forzado tras incrementar el contador revierte el alta (172.5701ms)
+✔ SQLITE_FULL no deja un registro parcial ni consume la serie (3.2084ms)
+✔ Una respuesta de otra fila no confirma la sincronización (3.5262ms)
+✔ JPEG vacío, corrupto y etiqueta tapada no registran lecturas (124.8298ms)
+✔ 100 lecturas consecutivas, 10.000 altas, búsquedas, paginación y estadísticas (5851.7053ms)
+✔ El primer toque acerca a 1,25× en Android sin pasar por la zona plana de CameraX (0.8037ms)
+✔ Barra continua y reversible, con extremos de 1× y aumento máximo (0.8502ms)
+✔ El pellizco parte del nivel actual, aproxima y aleja sin desbordar (0.1971ms)
+✔ Sin zoom se conserva el encuadre de la cámara y no se inventan aumentos (0.1195ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12643.3502
+
+EXIT 0

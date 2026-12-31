@@ -1,0 +1,20 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'cl.serialscan.zoom'
+version = '1.0.0'
+
+android {
+  namespace "cl.serialscan.zoom"
+  defaultConfig {
+    versionCode 1
+    versionName "1.0.0"
+  }
+}
+
+dependencies {
+  // Use the same CameraX provider and version as expo-camera 55.0.23.
+  implementation "androidx.camera:camera-lifecycle:1.5.1"
+}

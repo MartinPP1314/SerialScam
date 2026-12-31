@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "SerialScan",
+    "slug": "serialscan",
+    "version": "2.0.0",
+    "scheme": "serialscan",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["android"],
+    "android": {
+      "package": "cl.serialscan.mobile",
+      "versionCode": 3,
+      "allowBackup": false,
+      "adaptiveIcon": { "foregroundImage": "./assets/foreground.png", "backgroundColor": "#2563EB" },
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        { "image": "./assets/foreground.png", "backgroundColor": "#2563EB", "imageWidth": 180 }
+      ],
+      [
+        "expo-camera",
+        {
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": true,
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-audio",
+        { "microphonePermission": false, "recordAudioAndroid": false, "enableBackgroundPlayback": false }
+      ],
+      ["expo-sqlite", { "useSQLCipher": true }],
+      "expo-secure-store",
+      "./plugins/gradle.cjs"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+# Protocolo de aceptación
+
+Usa una cuenta y una base de prueba. Abre [la hoja de etiquetas](etiquetas.html) en otro equipo o imprímela. Prueba en un teléfono Android físico.
+
+1. Al iniciar, el total y los registros del día deben estar en cero. Comprueba que no se solicita acceso a la cámara hasta seleccionar una categoría. Deniega el acceso, ingresa un código manual con ceros y después reactiva el permiso desde el sistema.
+2. Lee las nueve etiquetas de la hoja, una por vez, con luz normal y con linterna. Prueba zoom, captura y selección desde galería. Comprueba contenido y formato. El lector de imágenes de [Expo Camera](https://docs.expo.dev/versions/v55.0.0/sdk/camera/#camerascanfromurlasyncurl-barcodetypes) se complementa con decodificación local de píxeles. Comprueba el comportamiento con una foto borrosa y otra sin código.
+3. Mantén un código en pantalla. Debe guardarse una sola unidad. Escanéalo de nuevo y revisa las cuatro opciones. Registrar otra unidad debe mantener el código y cambiar la serie. Verifica vibración y sonido con los interruptores activos e inactivos.
+4. Cambia prefijo, formato, longitud y modo oscuro. Crea un destino. Desactiva el guardado automático y confirma que cancelar no consuma una serie. Activa las fotografías y comprueba la imagen tras cerrar la aplicación y reiniciar el teléfono.
+5. Activa modo avión y registra varios dispositivos. Edita marca, modelo, destino, estado y observaciones. Comprueba búsquedas y filtros, deshacer, papelera y recuperación. Comprueba que se mantengan el código original y la serie.
+6. Copia, comparte y lee el QR con otro teléfono. Exporta los resultados filtrados, abre Excel y PDF, e importa CSV como texto. Revisa caracteres acentuados, ceros y observaciones extensas. Crea una copia cifrada y restaura con clave correcta e incorrecta. Repite la importación y confirma que no haya duplicados.
+7. Con la misma cuenta en dos teléfonos, sincroniza ambos y desconéctalos. Escanea simultáneamente el mismo código. Las series deben ser diferentes. Al reconectar y mantener ambas apps activas, comprueba que ambos historiales converjan y conservan ambas unidades. Edita el mismo registro desde ambos teléfonos sin conexión. Al sincronizar debe poder elegirse la versión a conservar. Prueba el borrado y la recuperación desde teléfonos diferentes.
+8. Usa otra cuenta en una instalación independiente. Comprueba que no pueda leer ni cambiar los registros de la primera. Verifica cierre de sesión, reconexión, expiración del token e interrupción de la red durante una subida de foto.
+9. Con lector de pantalla, texto grande y orientación vertical, comprueba etiquetas, contraste, botones y desplazamiento en ambos temas.

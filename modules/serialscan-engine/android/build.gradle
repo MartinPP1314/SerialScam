@@ -1,0 +1,32 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+group = 'cl.serialscan.engine'
+version = '2.0.0'
+android {
+  namespace "cl.serialscan.engine"
+  ndkVersion rootProject.ext.ndkVersion
+  sourceSets.main.jniLibs.srcDirs += ["$buildDir/rust-libs"]
+  defaultConfig {
+    versionCode 3
+    versionName '2.0.0'
+    consumerProguardFiles 'consumer-rules.pro' }
+}
+def root = file('../../..')
+def abis = findProperty('reactNativeArchitectures') ?: 'arm64-v8a,armeabi-v7a,x86_64'
+def local = new Properties()
+def settingsFile = rootProject.file('local.properties')
+if (settingsFile.exists()) settingsFile.withInputStream { local.load(it) }
+def buildEngine = tasks.register("buildSerialScan", Exec) {
+  workingDir root
+  inputs.files(fileTree("$root/engine"), "$root/Cargo.toml", "$root/Cargo.lock", "$root/scripts/android-rust.cjs")
+  inputs.property('architectures', abis)
+  outputs.dir("$buildDir/rust-libs")
+  environment "ANDROID_NDK_HOME", android.ndkDirectory
+  ['CARGO_HOME', 'CARGO_TARGET_DIR', 'RUSTC', 'SERIALSCAN_CARGO'].each { key ->
+    if (local[key]) environment key, local[key]
+  }
+  commandLine 'node', 'scripts/android-rust.cjs', abis, "$buildDir/rust-libs"
+}
+preBuild.dependsOn(buildEngine)

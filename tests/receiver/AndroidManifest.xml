@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cl.serialscan.testreceiver">
+ <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34"/>
+ <application android:label="Prueba local" android:debuggable="true" android:allowBackup="false">
+  <activity android:name=".Receiver" android:exported="true" android:label="Prueba local">
+   <intent-filter>
+    <action android:name="android.intent.action.SEND"/>
+    <category android:name="android.intent.category.DEFAULT"/>
+    <data android:mimeType="*/*"/>
+   </intent-filter>
+  </activity>
+ </application>
+</manifest>
